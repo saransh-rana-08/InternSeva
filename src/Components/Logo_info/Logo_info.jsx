@@ -11,7 +11,7 @@ const Logo_info = () => {
         <div className='info'>
             <div className="name-sign"></div>
                 <h1>
-                    Welcome to Saransh rana,
+                    Hii , Saransh rana,
                 </h1>
                 <span>
                   <img src="src\assets\waving-hand.svg" alt="" />
