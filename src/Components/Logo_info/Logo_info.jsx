@@ -18,7 +18,7 @@ const Logo_info = () => {
           </div>
 
           <div className="content">
-            <h2>Your gateway to opportunities, growth, and learning</h2>
+            <h2>Your gateway to opportunities, growth and learning</h2>
           </div>
         </div>
       </div>

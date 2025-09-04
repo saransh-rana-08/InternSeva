@@ -5,6 +5,7 @@ import Last from './Footer/Last';
 import Contact from './contact/Contact';
 import TodoApp from './todo/TodoApp';
 import Todo_btn from './todo-btn/Todo_btn';
+import Marquee_page from './Marquee/Marquee_page';
 
 const Home = () => {
   const [showTodo, setShowTodo] = useState(false);
@@ -17,6 +18,7 @@ const Home = () => {
     <div>
       <Logo_info />
       <Img_mov />
+      <Marquee_page />
       <Contact />
       <Last />
 

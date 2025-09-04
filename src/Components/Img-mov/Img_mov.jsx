@@ -3,8 +3,7 @@ import "./Img_mov.css";
 
 const Img_mov = () => {
   const images = [
-    "src/assets/marquue/Banner01.png",
-    "src/assets/long-img.jpg",
+    "src/assets/Banner01.png"
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

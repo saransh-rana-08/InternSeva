@@ -23,3 +23,9 @@
     justify-content: center;
     gap: 2rem;
 }
+.content h2{
+    max-width: 30rem;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
