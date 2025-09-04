@@ -1,0 +1,115 @@
+.contact-container{
+    width: 100%;
+    height: 30rem;
+    display: flex;
+    
+
+}
+.call{
+    display: flex;
+    align-items: center;
+    
+    justify-content: center;
+    gap: 1rem;
+}
+.contact-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.svg-call svg{
+    height: 2.5rem;
+    width: 2.5rem;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+}
+.mail{
+    margin-left: 5rem;
+}
+.main-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 30rem;
+}
+
+.user-details{
+    width: 35rem;
+    height: 3rem;
+    display: grid;
+    margin-right: 190px;
+    padding: 10px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(3,1fr);
+    row-gap: 2rem;
+    column-gap: 2rem;
+    margin-bottom: 77px;
+}
+
+.user-message{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.input-box textarea{
+    width: 100%;
+    height: 5rem;
+    border-radius: 5px ;
+    background-color:rgb(6, 47, 79);
+    color: white;
+    text-align: left;
+    font-size:1.25rem;
+}
+.input-box textarea::placeholder{
+    color: white;
+    font-size:1.25rem;
+}
+
+.input-box input{
+    width: 16rem;
+    height: 2.5rem;
+    border-radius: 5px ;
+    background-color:rgb(6, 47, 79);
+    color: white;
+    text-align: left;
+    font-size:1.25rem;
+}
+.input-box input::placeholder{
+    color: white;
+    font-size:1.25rem;
+}
+
+
+.right{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 30rem;
+    margin-bottom: 64px;
+}
+.sub-btn{
+    width: 100%;
+    margin-left: 13rem;
+    
+}
+.sub-btn button{
+    height: 2rem;
+    width: 8rem;
+    border-radius: 2rem;
+    background-color:rgb(6, 47, 79);
+    color: white;
+}
+
+.sub-btn button:hover{
+    cursor: pointer;
+}
